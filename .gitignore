@@ -8,6 +8,7 @@ node_modules/
 dist/
 output/
 .vite/
+.cloudflare/
 coverage/
 playwright-report/
 test-results/

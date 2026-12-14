@@ -1,6 +1,6 @@
 # Prompt 历史
 
-本页保留两次用户需求和制作四季远景时使用的英文提示词。原始参考照片保留在本地。
+本页保留公开的用户需求和制作四季远景时使用的英文提示词。原始参考照片保留在本地。
 
 ## 2026-12-13 · 网页创作
 
@@ -44,3 +44,16 @@
 > [https://github.com/XunMengWinter/MiniCity-6.3Astra](https://github.com/XunMengWinter/CatLife-6.3Astra)
 
 原链接显示文字与跳转地址不同。本项目按跳转地址使用 [XunMengWinter/CatLife-6.3Astra](https://github.com/XunMengWinter/CatLife-6.3Astra)，沿用仓库已有的 Apache-2.0 许可证。
+
+## 2026-12-14 · 上线部署
+
+> 我想把这个网站上线到 aicoding101.app，类似这个链接：
+> https://howls-castle.aicoding101.app/
+>
+> 给我一个合适的链接。
+
+> 线上链接有没有添加到 README？没有的话请帮我更新并提交到 GitHub
+
+### 实现说明
+
+新增 [cloudflare.config.ts](cloudflare.config.ts) 并通过 Cloudflare Workers 静态资源托管部署 `dist/`，绑定自定义域名 [https://pudding-life.aicoding101.app/](https://pudding-life.aicoding101.app/)（与包名 `pudding-life` 一致），同时在 [.gitignore](.gitignore) 中忽略 `.cloudflare/` 临时构建输出，并在 [README.md](README.md) 中补充在线观看入口。
