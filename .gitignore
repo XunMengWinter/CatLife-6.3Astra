@@ -1,0 +1,27 @@
+# Personal photo references. These are never required by the app.
+/小布丁/
+/references/
+/private/
+
+# Dependencies, builds and local test results
+node_modules/
+dist/
+output/
+.vite/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.log
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+.DS_Store
+.idea/
+.vscode/
+.codex/

@@ -1,0 +1,20 @@
+{
+  "name": "pudding-life",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build && node scripts/offline.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "vite": "7.3.8",
+    "typescript": "^5.9.0",
+    "@types/three": "^0.180.0"
+  },
+  "license": "Apache-2.0",
+  "repository": "github:XunMengWinter/CatLife-6.3Astra"
+}

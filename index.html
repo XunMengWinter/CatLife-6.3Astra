@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>小布丁的一生</title>
+    <meta name="theme-color" content="#98c8d6" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='25'%3E🐾%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas aria-label="小布丁追逐金色蝴蝶，点击跳跃"></canvas>
+    <div class="shade"></div>
+    <header>
+      <h1>
+        小布丁的一生<svg viewBox="0 0 40 40">
+          <g fill="currentColor" stroke="none">
+            <ellipse cx="6" cy="18" rx="4" ry="6" transform="rotate(-24 6 18)" />
+            <ellipse cx="15" cy="9" rx="4.3" ry="6.5" />
+            <ellipse cx="26" cy="9" rx="4.3" ry="6.5" />
+            <ellipse cx="34" cy="18" rx="4" ry="6" transform="rotate(24 34 18)" />
+            <path
+              d="M20 17Q15 17 9 26C4 34 11 39 16 36Q20 34 24 36C31 39 36 32 31 26Q25 17 20 17"
+            />
+          </g>
+        </svg>
+      </h1>
+      <div>THE LIFE OF PUDDING</div>
+    </header>
+    <aside>
+      <button id="sound" aria-label="开启音乐" title="开启音乐">
+        <svg viewBox="0 0 24 24">
+          <path d="M9 17V5l11-2v12" />
+          <ellipse cx="5.8" cy="17.7" rx="3.2" ry="2.6" />
+          <ellipse cx="16.8" cy="15.7" rx="3.2" ry="2.6" />
+          <path class="slash" d="M2 2l20 20" />
+        </svg>
+      </button>
+      <button id="expand" aria-label="全屏" title="全屏">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M3 9V4a1 1 0 011-1h5m6 0h5a1 1 0 011 1v5M3 15v5a1 1 0 001 1h5m6 0h5a1 1 0 001-1v-5"
+          />
+        </svg>
+      </button>
+    </aside>
+    <section>
+      <button id="play" aria-label="暂停" title="暂停">
+        <svg viewBox="0 0 24 24" class="pause"><path stroke-width="3.6" d="M8 5v14M16 5v14" /></svg
+        ><svg class="resume" viewBox="0 0 24 24">
+          <path d="M6 4l14 8-14 8z" fill="currentColor" />
+        </svg>
+      </button>
+      <button id="restart" aria-label="重新开始" title="重新开始">
+        <svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1.5 7M3 4v6h6" /></svg>
+      </button>
+    </section>
+    <nav aria-label="四季时间轴">
+      <input aria-label="旅程进度" type="range" min="0" max="100" step=".01" value="0" />
+      <button aria-label="春日花海">
+        <svg viewBox="0 0 28 28">
+          <g fill="currentColor" stroke="none" id="flower"></g>
+          <circle cx="14" cy="14" r="2.3" fill="#ffe698" stroke="none" /></svg
+        ><span>春</span>
+      </button>
+      <button aria-label="夏日森林">
+        <svg viewBox="0 0 28 28">
+          <circle cx="14" cy="14" r="5.7" />
+          <path
+            d="M14 2v3m0 18v3M2 14h3m18 0h3M5.5 5.5l2.1 2.1m12.8 12.8l2.1 2.1m-17 0 2.1-2.1M20.4 7.6l2.1-2.1"
+          /></svg
+        ><span>夏</span>
+      </button>
+      <button aria-label="秋日麦田">
+        <svg viewBox="0 0 28 28">
+          <path
+            d="M14 26v-7M14 20l-4 1 .5-2L3 14l2-.9-1.4-4.7 5 1.1.7-2.1 2.3 3.7L11 5l1.6.7L14 2l1.6 3.7L17 5l-.7 6.1 2.5-3.7.8 2.1 5-1.1-1.5 4.7 2 .9-7.3 5 .4 2-4.2-1z"
+            fill="currentColor"
+            stroke-width="1"
+          /></svg
+        ><span>秋</span>
+      </button>
+      <button aria-label="冬日雪地">
+        <svg viewBox="0 0 28 28" id="snow"></svg><span>冬</span>
+      </button>
+    </nav>
+    <div id="hint">
+      <svg viewBox="0 0 24 24">
+        <rect x="5" y="2" width="14" height="20" rx="7" />
+        <path d="M12 6v4" /></svg
+      >点击画面跳跃
+    </div>
+    <div id="error" hidden>请打开浏览器的硬件加速，使用支持 WebGL 2 的浏览器观看。</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
